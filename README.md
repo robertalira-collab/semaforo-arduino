@@ -22,3 +22,10 @@ Como ampliação, será proposto o desenvolvimento de um semáforo para pedestre
 A atividade permitirá desenvolver o pensamento computacional, a lógica de programação, a compreensão de circuitos eletrônicos, a resolução de problemas e o trabalho colaborativo. Também possibilitará relacionar conhecimentos matemáticos à medição do tempo e refletir sobre segurança no trânsito, cidadania, acessibilidade e mobilidade urbana.
 
 O projeto demonstra como a tecnologia pode contribuir para compreender problemas reais e desenvolver soluções criativas.
+
+## Circuito no Tinkercad
+https://www.tinkercad.com/things/ae0G4SFDB8g-semaforo 
+
+### Imagem da montagem
+![Circuito do semáforo](circuito.png)
+
